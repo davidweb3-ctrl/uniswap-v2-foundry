@@ -1,0 +1,11 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+auto_detect_solc = true
+optimizer = true
+optimizer_runs = 200
+via_ir = true  # 使用 IR 编译以支持多个 Solidity 版本
+
+# 注意：编译时可能会看到一些 note 级别的 lint 警告
+# 这些是代码风格建议，不影响功能，详见 docs/lint-warnings.md
